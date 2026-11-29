@@ -262,11 +262,9 @@ font-family: 'Lora', serif;
 
 .order-cart-box {
   position: sticky;
-  top: calc(var(--header-h) + 1rem);
-  max-height: calc(100vh - var(--header-h) - 2rem);
-  max-height: calc(100dvh - var(--header-h) - 2rem);
+  top: 100px;
+  max-height: calc(100vh - 120px);
   overflow-y: auto;
-  overscroll-behavior: contain;
   z-index: 10;
   flex: 1 1 320px;
   background-color: #fffcf7;
@@ -275,6 +273,14 @@ font-family: 'Lora', serif;
   padding: 22px;
   box-sizing: border-box;
   box-shadow: 0 10px 24px -14px rgba(62, 43, 39, 0.35);
+}
+
+@media (max-width: 990px) {
+  .order-cart-box { 
+    position: static;
+    max-height: none; 
+    overflow: visible; 
+  }
 }
 
 .order-cart-header {
@@ -400,21 +406,18 @@ font-family: 'Lora', serif;
   background-color: #f3f9ee;
 }
 
-@media (max-width: 960px) {
+@media (max-width: 900px) {
   .order-layout {
     flex-direction: column;
   }
 
-  .order-menu-column,
   .order-cart-box {
     width: 100%;
     flex: 1 1 100%;
   }
 
-  .order-cart-box {
-    position: static;
-    max-height: none;
-    overflow: visible;
+  .order-menu-column {
+    margin:  0.5rem 4rem;
   }
 
   .order-jump { display: inline-flex; }
@@ -422,7 +425,7 @@ font-family: 'Lora', serif;
 
 @media (max-width: 640px) {
   .order-page .order-banner-title {
-    font-size: 2.1rem;
+    font-size: 4rem;
   }
 }
 

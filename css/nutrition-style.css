@@ -22,9 +22,11 @@
     color: #3e2b27;
     text-decoration: none;
 }
+
 .nutrition-back:hover { 
     background: #3e2b27; 
-    color: #FDF8F2; }
+    color: #FDF8F2; 
+}
 
 .nutrition-hero h1 {
     margin: 26px 0 12px;
@@ -104,9 +106,9 @@
 }
 
 .nutri-body {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
     padding: 0 16px 18px;
 }
 
@@ -261,16 +263,32 @@
 /* small screens */
 @media (max-width: 700px) {
     .nutrition-page { padding-top: 36px; }
+    .nutrition-page h2 { font-size: 9rem; }
+    .nutrition-page h3 {
+        font-size: 1rem;
+    }
+    .nutrition-page p span {
+        font-size: 0.9rem;
+    }
     .nutri-class-header { padding: 16px 18px; }
-    .nutri-class-header h2 { font-size: 1.4rem; }
-    .nutri-body { padding: 0 10px 14px; }
-    .nutri-card-head { gap: 10px; padding-right: 12px; }
+    .nutri-class-header h2 { font-size: 2rem; }
+    .nutri-body { 
+        display: flex;
+        flex-direction: column;
+        padding: 0 10px 14px;
+        margin: 0 1rem; 
+    }
+    .nutri-card-head { 
+        gap: 10px; 
+        padding-right: 12px;
+        margin: 5px 6px;  
+    }
     .nutri-pics { width: 54px; height: 54px; }
-    .nutri-card-body { grid-template-columns: 1fr; }
-}
-
-@media (max-width: 700px) {
-    .nutri-card-head { margin: 5px 6px; }
-    .nutri-card-body { margin: 0 6px; padding: 16px 12px; }
+    .nutri-card-body { 
+        grid-template-columns: 1fr; 
+        margin: 0 6px;
+        padding: 16px 12px;
+    }
     .ingredients-info { margin: 8px 6px; }
 }
+

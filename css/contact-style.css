@@ -1,10 +1,20 @@
-.contacts-section-head h1 {
-    font-size: 2rem;
+.contacts-section-head {
+    min-height: 25vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
 
+.contacts-section-head h1 {
+    font-size: 4rem;
+    font-weight: 700;
 }
 
 .contacts-section-head p {
     font-size: 1.05rem;
+    color: #46533a;
+    gap: 0;
 }
 
 .inside-contacts-cards {
@@ -112,18 +122,8 @@
     background: linear-gradient(180deg, #fffdf8 0%, #f4f8ee 100%);
 }
 
-.contact-form-card .eyebrow {
-    margin-top: 0.5rem;
-    font-family: 'Outfit', sans-serif;
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: #C86D51;
-}
-
 .contact-form-card h2 {
-    font-family: 'Fraunces', serif;
+    font-family: 'Outfit', sans-serif;
     font-size: clamp(1.6rem, 3vw, 2.1rem);
     margin: 0.15rem 0 0.4rem;
 }

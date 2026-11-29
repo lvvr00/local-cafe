@@ -263,7 +263,6 @@ button.cta {
     border-radius: 20px;
 }
 
-
 .new-arrivals {
     display: grid;
     max-height: auto;
@@ -273,7 +272,6 @@ button.cta {
     font-family: 'Outfit', sans-serif;
     color: #3e2b27;
 }
-
 
 .new-arrivals h3 {
     margin: 8px 0 0;

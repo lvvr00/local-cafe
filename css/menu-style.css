@@ -91,7 +91,8 @@
 
 .menu-sidebar {
     position: sticky;
-    top: calc(var(--header-h) + 1.5rem);
+    top: 105px;
+    align-self: start;
 }
 
 .filter {
@@ -278,11 +279,6 @@
     font-weight: 700;
 }
 
-#pastries .item-price {
-    background: none;
-    color: #5F6F52;
-}
-
 .item-more {
     font-family: 'Lora', serif;
     font-size: 0.95rem;
@@ -290,8 +286,7 @@
     color: #6B5048;
     text-decoration: none;
     white-space: nowrap;
-    transition: color 0.2s ease, border-color 0.2s ease;
-    
+    transition: color 0.2s ease, border-color 0.2s ease;  
 }
 
 .item-more:hover {
@@ -299,17 +294,51 @@
     border-bottom: 1px solid #5F6F52;
 }
 
-#pastries .item-more:hover,
-#pastries .item-more:focus-visible {
-    color: #5F6F52;
-    border-color: #5F6F52;
-}
-
 .item-more:focus-visible {
     outline: 2px solid currentColor;
     outline-offset: 3px;
     border-radius: 4px;
 }
+
+/* go to nutrition page */
+
+.go-to-nutri {
+    min-height: 30vh;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+}
+
+.go-to-nutri h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 3rem;
+}
+
+.go-to-nutri p {
+    font-family: 'Lora', serif;
+    font-size: 1.15rem;
+    margin-bottom: 30px;
+}
+
+.menu-to-nutri {
+    display: inline-block;
+    padding: 6px 18px;
+    border: 1.5px solid #3e2b27;
+    border-radius: 999px;
+    font-family: 'Lora', serif;
+    font-style: italic;
+    color: #3e2b27;
+    text-decoration: none;
+}
+
+.menu-to-nutri:hover { 
+    background: #3e2b27; 
+    color: #FDF8F2; 
+}
+
 
 
 /* responsiveness */
