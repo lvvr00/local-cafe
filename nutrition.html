@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ANGKOR | Café and Pastries</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;0,900;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  </head>
+
+  <body>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the navigation menu">
+    <header>
+      <div class="site-header">
+        <div class="wrap header-inner">
+          <a href="index.html" class="logo">
+            <span class="logo-mark">
+                <img src="assets/cafe-logo.jpg" alt=" ANGKOR Logo">
+            </span>
+            <span class="logo-text">
+                <span class="logo-name"> ANGKOR</span>
+                <span class="logo-subtitle">Coffee &amp; Pastries</span>
+            </span>
+          </a>
+
+          <nav class="nav-desktop" aria-label="Primary">
+              <a href="index.html">Home</a>
+              <a href="about.html">Our Story</a>
+              <a href="menu.html" class="active">Menu</a>
+              <a href="news.html">News &amp; Promos</a>
+              <a href="contact.html">Visit Us</a>
+              <a href="order.html" class="nav-order-mobile">Order Now</a>
+          </nav>
+
+          <div class="header-actions">
+              <a href="order.html" class="btn btn-filled order-btn-desktop">Order Now</a>
+                  <label for="nav-toggle" class="hamburger" aria-label="Toggle menu"><span class="bar"></span></label>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="nutrition-page">
+
+      <!--back to home, hero, nav-->
+      <section class="nutrition-hero">
+        <a class="nutrition-back" href="menu.html">&larr; back to menu</a>
+        <h1>What’s in your order?</h1>
+        <p>See our full ingredients and nutrition list below!</p>
+        <nav class="nutrition-tabs">
+          <a href="#sec-featured">featured</a>
+          <a href="#sec-coffee">coffee</a>
+          <a href="#sec-non-coffee">non coffee</a>
+          <a href="#sec-pastries">pastries</a><a href="#sec-specials">specials</a>
+        </nav>
+      </section>
+
+      
+      <!-- featured stuff -->
+      <section class="nutrition-group" id="sec-featured">
+        <div class="nutri-class-header">
+          <h2>featured drinks &amp; pastries</h2>
+        </div>
+        <div class="nutri-body">
+          <article class="nutri-card" id="strawberry-matcha-latte">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/strawberry-matcha-latte.jpg" alt="strawberry matcha latte">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Strawberry Matcha Latte</p>
+                <p class="nutri-subtitle">serving size: 16 oz</p>
+              </div>
+              <p class="nutrition-price">$3.95</p>
+            </div>
+
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>240cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>7g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>38g</td></tr>
+                  <tr class="sub-item"><th scope="row">Sugars</th><td>31g</td></tr>
+                  <tr><th scope="row">Protein</th><td>8g</td></tr>
+                  <tr><th scope="row">Caffeine</th><td>70mg</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>Matcha, Strawberry purée, Milk, Cane sugar, Ice</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>milk</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="almond-croissant">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/almond-croissant.jpg" alt="almond croissant">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Almond Croissant</p>
+                <p class="nutri-subtitle">serving size: 1 piece (95 g)</p>
+              </div>
+              <p class="nutrition-price">$2.95</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>380cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>22g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>38g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>14g</td></tr>
+                  <tr><th scope="row">Protein</th><td>8g</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>wheat flour, butter, almond cream, almonds, dark chocolate</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>milk, glucose, nuts</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="pancake-souffle">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/souffle.jpg" alt="pancake souffle">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Pancake Soufflé</p>
+                <p class="nutri-subtitle">serving size: 3 pieces (200 g)</p>
+              </div>
+              <p class="nutrition-price">$5.50</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>480cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>18g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>62g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>28g</td></tr>
+                  <tr><th scope="row">Protein</th><td>12g</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>eggs, wheat flour, milk, butter, whipped cream, maple syrup</p></div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>flour, milk, eggs</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- coffee sections -->
+      <section class="nutrition-group" id="sec-coffee">
+        <div class="nutri-class-header">
+          <h2>coffee</h2>
+        </div>
+        <div class="nutri-body">
+          <article class="nutri-card" id="americano">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/americano.jpg" alt="americano">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Americano</p>
+                <p class="nutri-subtitle">serving size: 12 oz</p>
+              </div>
+              <p class="nutrition-price">$2.75</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>15cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>0g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>3g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>0g</td></tr>
+                  <tr><th scope="row">Protein</th><td>1g</td></tr>
+                  <tr><th scope="row">Caffeine</th><td>150mg</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3><p>espresso, hot water</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>no major allergens</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="iced-latte">
+            <div class="nutri-card-head">
+              <div class="nutri-pics"><img src="assets/menu-pictures/iced-latte.jpg" alt="iced latte">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Iced Latte</p>
+                <p class="nutri-subtitle">130 cal &middot; 16 oz</p>
+              </div>
+              <p class="nutrition-price">$3.50</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>130</td></tr>
+                  <tr><th scope="row">Total fat</th><td>7g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>11g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>10g</td></tr>
+                  <tr><th scope="row">Protein</th><td>8g</td></tr>
+                  <tr><th scope="row">Caffeine</th><td>150mg</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>espresso, milk, ice</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>milk</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="cappuccino">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/cappucino.jpg" alt="cappucino" >
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Cappuccino</p>
+                <p class="nutri-subtitle">serving size: 12 oz</p>
+              </div>
+              <p class="nutrition-price">$3.25</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>120cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>6g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>10g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>9g</td></tr>
+                  <tr><th scope="row">Protein</th><td>7g</td></tr>
+                  <tr><th scope="row">Caffeine</th><td>150mg</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>espresso, steamed milk, milk foam, cocoa</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>milk</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="espresso">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/espresso.jpg" alt="espresso" >
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Espresso</p>
+                <p class="nutri-subtitle">serving size: 2 oz</p>
+              </div>
+              <p class="nutrition-price">$2.25</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                <tr><th scope="row">Calories</th><td>5cal</td></tr>
+                <tr><th scope="row">Total fat</th><td>0g</td></tr>
+                <tr><th scope="row">Carbohydrates</th><td>1g</td></tr>
+                <tr><th scope="row">Sugars</th><td>0g</td></tr>
+                <tr><th scope="row">Protein</th><td>0g</td></tr>
+                <tr><th scope="row">Caffeine</th><td>125mg</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>espresso</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>no major allergens</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="caramel-latte">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/caramel-latte.jpg" alt="caramel latte" >
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Caramel Latte</p>
+                <p class="nutri-subtitle">serving size: 16 oz</p>
+              </div>
+              <p class="nutrition-price">$3.95</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                <tr><th scope="row">Calories</th><td>290cal</td></tr>
+                <tr><th scope="row">Total fat</th><td>11g</td></tr>
+                <tr><th scope="row">Carbohydrates</th><td>38g</td></tr>
+                <tr><th scope="row">Sugars</th><td>34g</td></tr>
+                <tr><th scope="row">Protein</th><td>9g</td></tr>
+                <tr><th scope="row">Caffeine</th><td>150mg</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>espresso, steamed milk, salted caramel, whipped cream</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>milk</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- non coffee -->
+      <section class="nutrition-group" id="sec-non-coffee">
+        <div class="nutri-class-header">
+          <h2>non coffee</h2>
+        </div>
+        <div class="nutri-body">
+          <article class="nutri-card" id="matcha-latte">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/matcha-latte.jpg" alt="matcha latte">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Matcha Latte</p>
+                <p class="nutri-subtitle">serving size: 16 oz</p>
+              </div>
+              <p class="nutrition-price">$3.75</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>190cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>7g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>22g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>19g</td></tr>
+                  <tr><th scope="row">Protein</th><td>8g</td></tr>
+                  <tr><th scope="row">Caffeine</th><td>70mg</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>matcha, milk, cane sugar</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>milk</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="hot-chocolate">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/hot-chocolate.jpg" alt="hot chocolate">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Hot Chocolate</p>
+                <p class="nutri-subtitle">320 cal &middot; 12 oz</p>
+              </div>
+              <p class="nutrition-price">$3.50</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>320</td></tr>
+                  <tr><th scope="row">Total fat</th><td>12g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>46g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>40g</td></tr>
+                  <tr><th scope="row">Protein</th><td>9g</td></tr>
+                  <tr><th scope="row">Caffeine</th><td>15mg</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>milk, cocoa, dark chocolate, whipped cream</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>milk, soy</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="spiced-chai-tea">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/spiced-chai-tea.jpg" alt="spiced chai tea">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Spiced Chai Tea</p>
+                <p class="nutri-subtitle">serving size: 12 oz</p>
+              </div>
+              <p class="nutrition-price">$3.50</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>210cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>5g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>38g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>35g</td></tr>
+                  <tr><th scope="row">Protein</th><td>6g</td></tr>
+                  <tr><th scope="row">Caffeine</th><td>50mg</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>black tea, milk, honey, cardamom, cinnamon, ginger</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>milk</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="boba-milk-tea">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/boba-milk-tea.jpg" alt="boba tea">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Boba Milk Tea</p>
+                <p class="nutri-subtitle">serving size: 16 oz</p>
+              </div>
+              <p class="nutrition-price">$3.75</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>360</td></tr>
+                  <tr><th scope="row">Total fat</th><td>8g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>66g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>48g</td></tr>
+                  <tr><th scope="row">Protein</th><td>5g</td></tr>
+                  <tr><th scope="row">Caffeine</th><td>60mg</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>black tea, milk, tapioca pearls, brown sugar syrup</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>milk</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="iced-lemon-tea">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/iced-lemon-tea.jpg" alt="iced lemon tea">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Iced Lemon Tea</p>
+                <p class="nutri-subtitle">serving size: 16 oz</p>
+              </div>
+              <p class="nutrition-price">$2.75</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>110cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>0g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>28g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>26g</td></tr>
+                  <tr><th scope="row">Protein</th><td>0g</td></tr>
+                  <tr><th scope="row">Caffeine</th><td>40mg</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail"><h3>ingredients</h3><p>Black tea, Lemon, Cane sugar, Ice</p></div>
+                <div class="ingredients-detail"><h3>allergens</h3><p>No major allergens listed</p></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="hibiscus-iced-tea">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/hibicus-red-tea.jpg" alt="hibiscus red tea">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Hibiscus Iced Tea</p>
+                <p class="nutri-subtitle">serving size: 16 oz</p>
+              </div>
+              <p class="nutrition-price">$2.95</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>90cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>0g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>23g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>21g</td></tr>
+                  <tr><th scope="row">Protein</th><td>0g</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>hibiscus tea, honey, ice</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>No major allergens</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="nutrition-group" id="sec-pastries">
+        <div class="nutri-class-header">
+          <h2>pastries</h2>
+        </div>
+        <div class="nutri-body">
+          <article class="nutri-card" id="cinnamon-roll">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/cinnamonroll.jpg" alt="cinnamon roll">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Cinnamon Roll</p>
+                <p class="nutri-subtitle">serving size: 1 piece (120 g)</p>
+              </div>
+              <p class="nutrition-price">$3.25</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>420cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>18g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>58g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>28g</td></tr>
+                  <tr><th scope="row">Protein</th><td>6g</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>wheat flour, butter, cinnamon, sugar, cream cheese, egg</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>gluten, milk, egg</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="french-croissant">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/croissant.jpg" alt="french croissant">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">French Croissant</p>
+                <p class="nutri-subtitle">serving size: 1 piece (70 g)</p>
+              </div>
+              <p class="nutrition-price">$2.25</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>270cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>15g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>29g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>4g</td></tr>
+                  <tr><th scope="row">Protein</th><td>5g</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>wheat flour, butter, yeast, salt, egg</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>gluten, milk, egg</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="chocolate-chip-cookie">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/choco-cookies.jpg" alt="chocolate chip cookies">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Chocolate Chip Cookie</p>
+                <p class="nutri-subtitle">serving size: 1 piece (80 g)</p>
+              </div>
+              <p class="nutrition-price">$2.50</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>340</td></tr>
+                  <tr><th scope="row">Total fat</th><td>17g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>44g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>28g</td></tr>
+                  <tr><th scope="row">Protein</th><td>4g</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>wheat flour, butter, brown sugar, chocolate chips, egg, vanilla</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>gluten, milk, egg, soy</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="chocolate-roll">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/choco-roll.jpg" alt="chocolate roll">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Chocolate Roll</p>
+                <p class="nutri-subtitle">serving size: 1 piece (110 g)</p>
+              </div>
+              <p class="nutrition-price">$3.50</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>390cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>19g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>50g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>26g</td></tr>
+                  <tr><th scope="row">Protein</th><td>6g</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>wheat flour, butter, cocoa, dark chocolate, sugar, egg</p></div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>gluten, milk, egg, soy</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="apple-pie">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/apple-pie.jpg" alt="apple pie">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Apple Pie</p>
+                <p class="nutri-subtitle">serving: 1 slice (140 g)</p>
+              </div>
+              <p class="nutrition-price">$3.95</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>350cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>16g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>49g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>22g</td></tr>
+                  <tr><th scope="row">Protein</th><td>3g</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>apples, wheat flour, butter, sugar, cinnamon</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>gluten, milk</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="fruit-galette">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/fruit-galette.jpg" alt="fruit galette">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Fruit Galette</p>
+                <p class="nutri-subtitle">serving size: 1 piece (130 g)</p>
+              </div>
+              <p class="nutrition-price">$4.25</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>330</td></tr>
+                  <tr><th scope="row">Total fat</th><td>15g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>46g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>20g</td></tr>
+                  <tr><th scope="row">Protein</th><td>4g</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>fresh fruits, wheat flour, butter, sugar</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>gluten, milk</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="honey-toast">
+          <div class="nutri-card-head">
+            <div class="nutri-pics">
+              <img src="assets/menu-pictures/honey-toast.jpg" alt="honey toast">
+            </div>
+            <div class="nutri-title">
+              <p class="nutri-name">Honey Toast</p>
+              <p class="nutri-subtitle">serving size: 1 piece (250 g)</p>
+            </div>
+            <p class="nutrition-price">$5.25</p>
+          </div>
+          <div class="nutri-card-body">
+            <table class="nutrition-facts">
+              <tbody>
+                <tr><th scope="row">Calories</th><td>620cal</td></tr>
+                <tr><th scope="row">Total fat</th><td>24g</td></tr>
+                <tr><th scope="row">Carbohydrates</th><td>84g</td></tr>
+                <tr><th scope="row">Sugars</th><td>38g</td></tr>
+                <tr><th scope="row">Protein</th><td>14g</td></tr>
+              </tbody>
+            </table>
+            <div class="ingredients-info">
+              <div class="ingredients-detail">
+                <h3>ingredients</h3>
+                <p>wheat flour, butter, honey, whipped cream</p>
+              </div>
+              <div class="ingredients-detail">
+                <h3>allergens</h3>
+                <p>gluten, milk, egg</p>
+              </div>
+            </div>
+          </div>
+          </article>
+        </div>
+      </section>
+
+      <!--specials for christmas-->
+      <section class="nutrition-group" id="sec-specials">
+        <div class="nutri-class-header">
+          <h2>specials</h2>
+        </div>
+        <div class="nutri-body">
+          <article class="nutri-card" id="peppermint-latte">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/peppermint-latte.jpg" alt="peppermint latte">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Peppermint Latte</p>
+                <p class="nutri-subtitle">serving size: 16 oz</p>
+              </div>
+              <p class="nutrition-price">$4.25</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>270cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>8g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>40g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>36g</td></tr>
+                  <tr><th scope="row">Protein</th><td>9g</td></tr>
+                  <tr><th scope="row">Caffeine</th><td>150mg</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>espresso, steamed milk, peppermint syrup</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>milk</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="gingerbread-cookie">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/gingerbread-cookies.jpg" alt="gingerbread cookies">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Gingerbread Cookie</p>
+                <p class="nutri-subtitle">serving size: 1 piece (60 g)</p>
+              </div>
+              <p class="nutrition-price">$1.75</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                <tr><th scope="row">Calories</th><td>230cal</td></tr>
+                <tr><th scope="row">Total fat</th><td>8g</td></tr>
+                <tr><th scope="row">Carbohydrates</th><td>38g</td></tr>
+                <tr><th scope="row">Sugars</th><td>22g</td></tr>
+                <tr><th scope="row">Protein</th><td>3g</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>wheat flour, molasses, butter, ginger, cinnamon</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>gluten, milk</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="chocolate">
+            <div class="nutri-card-head">
+              <p class="nutri-pics"><img src="assets/menu-pictures/christmas-choco.jpg" alt="christmas themed chocolate"></p>
+              <div class="nutri-title">
+                <p class="nutri-name">Chocolate</p>
+                <p class="nutri-subtitle">serving size: 3 pieces (30 g)</p>
+              </div>
+              <p class="nutrition-price">$3.25</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>160cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>10g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>15g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>13g</td></tr>
+                  <tr><th scope="row">Protein</th><td>2g</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>cocoa, cocoa butter, sugar, milk</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>milk, soy</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="egg-tart">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/christmas-tarts.jpg" alt="christmas tarts">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Christmas Egg Tart</p>
+                <p class="nutri-subtitle">serving size: 1 piece (75 g)</p>
+              </div>
+              <p class="nutrition-price">$2.50</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>220cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>13g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>21g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>9g</td></tr>
+                  <tr><th scope="row">Protein</th><td>5g</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>wheat flour, butter, egg custard, sugar</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>gluten, milk, egg</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="nutri-card" id="chocolate-milkshake">
+            <div class="nutri-card-head">
+              <div class="nutri-pics">
+                <img src="assets/menu-pictures/choco-milkshake.jpg" alt="chocolate milkshake">
+              </div>
+              <div class="nutri-title">
+                <p class="nutri-name">Chocolate Milkshake</p>
+                <p class="nutri-subtitle">serving size: 16 oz</p>
+              </div>
+              <p class="nutrition-price">$4.50</p>
+            </div>
+            <div class="nutri-card-body">
+              <table class="nutrition-facts">
+                <tbody>
+                  <tr><th scope="row">Calories</th><td>520cal</td></tr>
+                  <tr><th scope="row">Total fat</th><td>22g</td></tr>
+                  <tr><th scope="row">Carbohydrates</th><td>70g</td></tr>
+                  <tr><th scope="row">Sugars</th><td>62g</td></tr>
+                  <tr><th scope="row">Protein</th><td>11g</td></tr>
+                  <tr><th scope="row">Caffeine</th><td>10mg</td></tr>
+                </tbody>
+              </table>
+              <div class="ingredients-info">
+                <div class="ingredients-detail">
+                  <h3>ingredients</h3>
+                  <p>chocolate ice cream, milk, cocoa, whipped cream</p>
+                </div>
+                <div class="ingredients-detail">
+                  <h3>allergens</h3>
+                  <p>milk</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!--footer sections-->
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+              <a href="index.html" class="logo">
+                  <p class="logo-mark">
+                      <img src="assets/cafe-logo.jpg" alt="Café Logo">
+                  </p>
+                  <p class="logo-text-footer">
+                      <p class="logo-name-footer">ANGKOR</p>
+                  </p>
+              </a>
+          </div>
+          <p>A cozy neighborhood safe haven serving hot espresso,and fresh pastries and cinnamon rolls daily.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html">Home Page</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="menu.html">Drinks &amp; Pastries Menu</a></li>
+            <li><a href="news.html">Events &amp; Promo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <ul>
+            <li>Mon – Fri: 7:00 AM – 7:00 PM</li>
+            <li>Saturday: 8:00 AM – 8:00 PM</li>
+            <li>Sunday: 8:00 AM – 9:00 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Find Us</h3>
+          <ul>
+            <li>Street 201R, near AUPP, Sangkat Kilometer 6, Khan Russey Keo, Phnom Penh</li>
+            <li><a href="contact.html" class="footer-link-accent">Get Directions &amp; Hours →</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <p>© 2026 CRAVE Café. Crafted with love &amp; care.</p>
+        <div class="social-media">
+          <a href="">Instagram</a>
+          <a href="">Facebook</a>
+          <a href="">Tiktok</a>
+        </div>
+      </div>
+    </footer>
+    
+    <script src="script.js"></script>
+  </body>
+</html>

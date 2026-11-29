@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angkor Café</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;0,900;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  </head>
+
+  <body>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the navigation menu">
+    <header>
+      <div class="site-header">
+        <div class="wrap header-inner">
+          <a href="index.html" class="logo">
+            <span class="logo-mark">
+                <img src="assets/cafe-logo.jpg" alt=" ANGKOR Logo">
+            </span>
+            <span class="logo-text">
+                <span class="logo-name"> ANGKOR</span>
+                <span class="logo-subtitle">Coffee &amp; Pastries</span>
+            </span>
+          </a>
+
+          <nav class="nav-desktop" aria-label="Primary">
+              <a href="index.html">Home</a>
+              <a href="about.html">Our Story</a>
+              <a href="menu.html" class="active">Menu</a>
+              <a href="news.html">News &amp; Promos</a>
+              <a href="contact.html">Visit Us</a>
+            
+              <a href="order.html" class="nav-order-mobile">Order Now</a>
+          </nav>
+
+          <div class="header-actions">
+              <a href="order.html" class="btn btn-filled order-btn-desktop">Order Now</a>
+                  <label for="nav-toggle" class="hamburger" aria-label="Toggle menu"><span class="bar"></span></label>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+        <div class="menu">
+          <div class="menu_hero">
+            <h2>sip, <br> bite, <br> &amp; unwind...!</h2>
+            <div class="menu_hero_pic">
+              <img src="assets/menu-banner.png" alt="matcha latte" style="display: none">
+            </div>
+            <h3 id="menu-h3">brewed with love and care</h3>
+          </div>
+
+          <div class="menu-second-grid">
+            <div class="menu-title">
+              <h2>Menu</h2>
+              <p>grab your daily dose of serotonin!</p>
+            </div>
+          </div>
+
+          <div class="menu-layout">
+            <div class="menu-sidebar">
+              <nav class="menu-filters" id="filters">
+                <a href="#all" class="filter active">All</a>
+                <a href="#coffee" class="filter">Coffee</a>
+                <a href="#non-coffee" class="filter">Non-coffee</a>
+                <a href="#pastries" class="filter">Pastries</a>
+                <a href="#specials" class="filter">Specials</a>
+              </nav>
+            </div>
+
+            <!--menu items (edit prices/descriptions here, and keep order.html in sync)-->
+            <div class="menu-items">
+
+                <section class="menu-food-section" id="all">
+                  <h2>featured drinks and pastries</h2>
+                  <div class="menu-stuff">
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/strawberry-matcha-latte.jpg" alt="strawberry matcha latte">
+                      </div>
+                      <h3 class="item-name">Strawberry Matcha Latte</h3>
+                      <p class="item-desc">Creamy matcha and milk layered over sweet strawberry purée</p>
+                      <div class="item-foot">
+                        <p class="item-price">$3.95</p>
+                        <a class="item-more" href="nutrition.html#strawberry-matcha-latte">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/almond-croissant.jpg" alt="almond croissant">
+                      </div>
+                      <h3 class="item-name">Almond Croissant</h3>
+                      <p class="item-desc">Flaky butter croissant topped with toasted almonds and a chocolate drizzle</p>
+                      <div class="item-foot">
+                        <p class="item-price">$2.95</p>
+                        <a class="item-more" href="nutrition.html#almond-croissant">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/souffle.jpg" alt="pancake soufflé">
+                      </div>
+                      <h3 class="item-name">Pancake Soufflé</h3>
+                      <p class="item-desc">Fluffy japanese-style pancakes served with whipped cream and maple syrup</p>
+                      <div class="item-foot">
+                        <p class="item-price">$5.50</p>
+                        <a class="item-more" href="nutrition.html#pancake-souffle">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                  </div>
+                </section>
+
+                <section class="menu-food-section" id="coffee">
+                  <h2>coffee</h2>
+                  <div class="menu-stuff">
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/americano.jpg" alt="americano">
+                      </div>
+                      <h3 class="item-name">Americano</h3>
+                      <p class="item-desc">Rich espresso with hot water for a smooth, bold cup</p>
+                      <div class="item-foot">
+                        <p class="item-price">$2.75</p>
+                        <a class="item-more" href="nutrition.html#americano">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/iced-latte.jpg" alt="iced latte">
+                      </div>
+                      <h3 class="item-name">Iced Latte</h3>
+                      <p class="item-desc">A double shot of espresso poured over cold milk and ice</p>
+                      <div class="item-foot">
+                        <p class="item-price">$3.50</p>
+                        <a class="item-more" href="nutrition.html#iced-latte">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/cappucino.jpg" alt="cappuccino">
+                      </div>
+                      <h3 class="item-name">Cappuccino</h3>
+                      <p class="item-desc">Equal parts espresso, steamed milk and foam, dusted with cocoa</p>
+                      <div class="item-foot">
+                        <p class="item-price">$3.25</p>
+                        <a class="item-more" href="nutrition.html#cappuccino">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/espresso.jpg" alt="espresso">
+                      </div>
+                      <h3 class="item-name">Espresso</h3>
+                      <p class="item-desc">A bold, concentrated shot of coffee to order</p>
+                      <div class="item-foot">
+                        <p class="item-price">$2.25</p>
+                        <a class="item-more" href="nutrition.html#espresso">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/caramel-latte.jpg" alt="caramel latte">
+                      </div>
+                      <h3 class="item-name">Caramel Latte</h3>
+                      <p class="item-desc">Espresso and steamed milk sweetened with salted caramel and whipped cream</p>
+                      <div class="item-foot">
+                        <p class="item-price">$3.95</p>
+                        <a class="item-more" href="nutrition.html#caramel-latte">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                  </div>
+                </section>
+
+                <section class="menu-food-section" id="non-coffee">
+                  <h2>Non coffee</h2>
+                  <div class="menu-stuff">
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/matcha-latte.jpg" alt="matcha latte">
+                      </div>
+                      <h3 class="item-name">Matcha Latte</h3>
+                      <p class="item-desc">Ground matcha whisked with steamed milk over ice</p>
+                      <div class="item-foot">
+                        <p class="item-price">$2.75</p>
+                        <a class="item-more" href="nutrition.html#matcha-latte">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/hot-chocolate.jpg" alt="hot chocolate">
+                      </div>
+                      <h3 class="item-name">Hot Chocolate</h3>
+                      <p class="item-desc">Cocoa melted into steamed milk and topped with whipped cream</p>
+                      <div class="item-foot">
+                        <p class="item-price">$3.50</p>
+                        <a class="item-more" href="nutrition.html#hot-chocolate">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/spiced-chai-tea.jpg" alt="spiced chai tea">
+                      </div>
+                      <h3 class="item-name">Spiced Chai Tea</h3>
+                      <p class="item-desc">Black tea simmered with cardamom, cinnamon and ginger, mized with milk</p>
+                      <div class="item-foot">
+                        <p class="item-price">$3.50</p>
+                        <a class="item-more" href="nutrition.html#spiced-chai-tea">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/boba-milk-tea.jpg" alt="boba milk tea">
+                      </div>
+                      <h3 class="item-name">Boba Milk Tea</h3>
+                      <p class="item-desc">Classic milk tea with chewy tapioca pearls and brown sugar syrup</p>
+                      <div class="item-foot">
+                        <p class="item-price">$2.75</p>
+                        <a class="item-more" href="nutrition.html#boba-milk-tea">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/iced-lemon-tea.jpg" alt="iced lemon tea">
+                      </div>
+                      <h3 class="item-name">Iced Lemon Tea</h3>
+                      <p class="item-desc">Black tea with fresh lemon, to freshen your morning</p>
+                      <div class="item-foot">
+                        <p class="item-price">$1.75</p>
+                        <a class="item-more" href="nutrition.html#iced-lemon-tea">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/hibicus-red-tea.jpg" alt="hisbiscus iced tea">
+                      </div>
+                      <h3 class="item-name">Hibiscus Iced Tea</h3>
+                      <p class="item-desc">Red hibiscus tea served over ice with a touch of honey</p>
+                      <div class="item-foot">
+                        <p class="item-price">$2.95</p>
+                        <a class="item-more" href="nutrition.html#hibiscus-iced-tea">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                  </div>
+                </section>
+
+                <section class="menu-food-section" id="pastries">
+                  <h2>Pastries</h2>
+                  <div class="menu-stuff">
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/cinnamonroll.jpg" alt="cinnamon roll">
+                      </div>
+                      <h3 class="item-name">Cinnamon Roll</h3>
+                      <p class="item-desc">Soft roll baked with cinnamon sugar and cream cheese icing</p>
+                      <div class="item-foot">
+                        <p class="item-price">$3.25</p>
+                        <a class="item-more" href="nutrition.html#cinnamon-roll">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/croissant.jpg" alt="french croissant">
+                      </div>
+                      <h3 class="item-name">French Croissant</h3>
+                      <p class="item-desc">Soft and flaky French butter croissant</p>
+                      <div class="item-foot">
+                        <p class="item-price">$2.25</p>
+                        <a class="item-more" href="nutrition.html#french-croissant">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/choco-cookies.jpg" alt="chocolate chip cookies">
+                      </div>
+                      <h3 class="item-name">Chocolate Chip Cookie</h3>
+                      <p class="item-desc">Soft and chewy cookie filled with chocolate surprises</p>
+                      <div class="item-foot">
+                        <p class="item-price">$2.50</p>
+                        <a class="item-more" href="nutrition.html#chocolate-chip-cookie">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/choco-roll.jpg" alt="chocolate roll">
+                      </div>
+                      <h3 class="item-name">Chocolate Roll</h3>
+                      <p class="item-desc">Tender roll filled with dark chocolate and dusted with cocoa powder</p>
+                      <div class="item-foot">
+                        <p class="item-price">$3.50</p>
+                        <a class="item-more" href="nutrition.html#chocolate-roll">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/apple-pie.jpg" alt="apple pie">
+                      </div>
+                      <h3 class="item-name">Apple Pie</h3>
+                      <p class="item-desc">Buttery crust filled with spiced cinnamon apples</p>
+                      <div class="item-foot">
+                        <p class="item-price">$3.95</p>
+                        <a class="item-more" href="nutrition.html#apple-pie">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/fruit-galette.jpg" alt="fruit galette">
+                      </div>
+                      <h3 class="item-name">Fruit Galette</h3>
+                      <p class="item-desc">Baked tart with a flaky crust and fruits</p>
+                      <div class="item-foot">
+                        <p class="item-price">$4.25</p>
+                        <a class="item-more" href="nutrition.html#fruit-galette">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/honey-toast.jpg" alt="honey toast">
+                      </div>
+                      <h3 class="item-name">Honey Toast</h3>
+                      <p class="item-desc">Baked toast drizzled with honey and topped with ice cream</p>
+                      <div class="item-foot">
+                        <p class="item-price">$5.25</p>
+                        <a class="item-more" href="nutrition.html#honey-toast">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                  </div>
+                </section>
+
+                <section class="menu-food-section" id="specials">
+                  <h2>Christmas Specials</h2>
+                  <div class="menu-stuff">
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/peppermint-latte.jpg" alt="peppermint latte">
+                      </div>
+                      <h3 class="item-name">Peppermint Latte</h3>
+                      <p class="item-desc">Espresso and steamed milk with peppermint syrup</p>
+                      <div class="item-foot">
+                        <p class="item-price">$4.25</p>
+                        <a class="item-more" href="nutrition.html#peppermint-latte">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/gingerbread-cookies.jpg" alt="gingerbread cookies">
+                      </div>
+                      <h3 class="item-name">Gingerbread Cookie</h3>
+                      <p class="item-desc">Spiced molasses cookie with warm ginger and cinnamon</p>
+                      <div class="item-foot">
+                        <p class="item-price">$2.75</p>
+                        <a class="item-more" href="nutrition.html#gingerbread-cookie">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/christmas-choco.jpg" alt="christmas chocolates">
+                      </div>
+                      <h3 class="item-name">Chocolates</h3>
+                      <p class="item-desc">Smooth handmade chocolates, with christmas theme</p>
+                      <div class="item-foot">
+                        <p class="item-price">$3.25</p>
+                        <a class="item-more" href="nutrition.html#chocolate">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/christmas-tarts.jpg" alt="egg tarts">
+                      </div>
+                      <h3 class="item-name">Egg Tart</h3>
+                      <p class="item-desc">Buttery shortcrust shell filled with a sweet egg custard</p>
+                      <div class="item-foot">
+                        <p class="item-price">$2.50</p>
+                        <a class="item-more" href="nutrition.html#egg-tart">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                    <article class="item">
+                      <div class="item-pictures">
+                        <img src="assets/menu-pictures/choco-milkshake.jpg" alt="ehocolate milkshake">
+                      </div>
+                      <h3 class="item-name">Chocolate Milkshake</h3>
+                      <p class="item-desc">Chocolate milkshake blended with ice cream and topped with whipped cream</p>
+                      <div class="item-foot">
+                        <p class="item-price">$4.50</p>
+                        <a class="item-more" href="nutrition.html#chocolate-milkshake">more info &rarr;</a>
+                      </div>
+                    </article>
+
+                  </div>
+                </section>
+
+                
+
+            </div>
+          </div>
+
+          <div class=" wrap go-to-nutri">
+            <h2>curious to know what's in your food?</h2>
+            <p>see our full nutritions!</p>
+            <a href="nutrition.html" class="menu-to-nutri">go to nutrition page</a>
+          </div>
+        </div>
+    </main>
+
+    <!--footer sections-->
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+              <a href="index.html" class="logo">
+                  <span class="logo-mark">
+                      <img src="assets/cafe-logo.jpg" alt=" ANGKOR Logo">
+                  </span>
+                  <span class="logo-text-footer">
+                      <span class="logo-name-footer"> ANGKOR</span>
+                  </span>
+              </a>
+          </div>
+          <p>A cozy cafe serving coffee and fresh pastries daily.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home Page</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="menu.html">Drinks &amp; Pastries Menu</a></li>
+            <li><a href="news.html">Events &amp; Promo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <ul>
+            <li>Mon – Fri: 7:00 AM – 7:00 PM</li>
+            <li>Saturday: 8:00 AM – 8:00 PM</li>
+            <li>Sunday: 8:00 AM – 9:00 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Find Us</h4>
+          <ul>
+            <li>Street 201R, near AUPP, Sangkat Kilometer 6, Khan Russey Keo, Phnom Penh</li>
+            <li><a href="contact.html" class="footer-link-accent">Get Directions &amp; Hours →</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <p>© 2026  ANGKOR Café. Crafted with love &amp; care.</p>
+        <div class="social-media">
+          <a href="">Instagram</a>
+          <a href="">Facebook</a>
+          <a href="">Tiktok</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
