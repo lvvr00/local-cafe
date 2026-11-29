@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 const stampsEL = document.getElementById("stamps");
 if (stampsEL) {
     for (let i = 0; i < 10; i++) {
@@ -74,3 +75,7 @@ if (stampsEL) {
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") toggle.checked = false; });
     window.addEventListener("pageshow", function () { toggle.checked = false; });
 })();
+=======
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+>>>>>>> 746a7455c6df8fd9aae71c906823f00c08b71945
