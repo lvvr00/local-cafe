@@ -1,4 +1,6 @@
-input, select, textarea {
+
+.promo-box input, .promo-box select, .promo-box textarea,
+.order-input, .order-select, .order-qty-input {
     width: 90%;
     padding: 10px;
     border: 1px solid #ccc;
@@ -9,7 +11,7 @@ input, select, textarea {
     margin-bottom: 10px;
     
 }
-label {
+.promo-box label {
     display: block;
     margin-bottom: 5px;
     font-size: 1.15rem;
@@ -171,7 +173,7 @@ button.cta {
     background-color: #b37d51a4;
 }
 
-.stamps.on {
+.stamp.on {
     border-style: solid;
     border-color: rgb(82, 43, 11);
     background-color: #6c3a0ee2;
@@ -206,7 +208,7 @@ button.cta {
     min-height: 70vh;
     min-height: 70svh;
     padding: 60px 24px;
-    background-image: url('/assets/patio-cafe.jpg');
+    background-image: url('/assets/cafe-banner.jpg');
     border-bottom: 1px solid #EADCCB;
     text-align: center;
 }

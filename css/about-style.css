@@ -13,21 +13,21 @@
 
 .about-hero h1 {
     font-family: 'Outfit', sans-serif;
-    font-size: 17rem;
-    padding: 14rem;
+    font-size: clamp(3.5rem, 14vw, 17rem);  
+    padding: clamp(3rem, 10vw, 14rem) 1rem; 
     color: rgb(252, 230, 209);
     text-align: center;
     
 }
 
 .menu-hero-subtitle {
-    margin: 0 14rem;
-    padding: 35px;
+    margin: 0 clamp(0rem, 12vw, 14rem); 
+    padding: clamp(1rem, 3vw, 35px);
 }
 
 .about-hero p {
     font-family: 'Lora', serif;
-    font-size: 2rem;
+    font-size: clamp(1.05rem, 2.2vw, 2rem); 
     text-align: center;
     color: rgb(240, 206, 185);
     margin-bottom: 50px;
@@ -42,14 +42,14 @@
 
 .about-section h2 {
     font-weight: 900;
-    font-size: 3rem;
+    font-size: clamp(2rem, 5vw, 3rem); 
     padding-top: 3rem;
 }
 
 
 .vibe {
     font-weight: 700;
-    font-size: 2rem;
+    font-size: clamp(1.3rem, 3vw, 2rem); 
     color: #6d835f;
     text-transform: lowercase;
     letter-spacing: 2px;
@@ -146,6 +146,7 @@
 }
 
 .visit-box {
+    margin-bottom: 3rem; 
     background-color: #ffffff;
     border: 1px solid #ebe0d3;
     border-radius: 20px;
@@ -176,17 +177,12 @@
     flex: 1;
 }
 
-
-.map-img {
+.map-frame {
+    display: block;
     width: 100%;
-    height: 260px;
-    object-fit: cover;
+    height: 300px;
+    border: 2px solid #e6dacb !important;
     border-radius: 14px;
-    border: 2px solid #e6dacb;
-}
-
-.map-img:hover {
-    filter: brightness(95%);
 }
 
 .cta-row {
@@ -200,28 +196,21 @@
 }
 
 
-@media (max-width: 850px) {
-  .top-header {
-    flex-direction: column;
-    gap: 15px;
-    padding: 20px;
-  }
+@media (max-width: 1100px) {
+  .card-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+}
 
-  .main-nav ul {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-  }
+@media (max-width: 900px) {
+  .about-hero { background-attachment: scroll; } /* fixed backgrounds are broken on iOS and jumpy on tablets */
+  .space-row, .visit-row { flex-direction: column; align-items: stretch; }
+  .space-img { width: 100%; height: 260px; }
+  .visit-box { padding: 1.5rem; }
+}
 
-  .card-row,
-  .space-row,
-  .visit-row,
-  .cta-row {
-    flex-direction: column;
-  }
-
-  .space-img {
-    width: 100%;
-    height: 260px;
-  }
+@media (max-width: 600px) {
+  .card-row { grid-template-columns: 1fr; }
+  .cta-row { flex-direction: column; }
+  .cta-row .btn { width: 100%; }
+  .about-section { margin-bottom: 30px; padding-bottom: 24px; }
+  .map-frame { height: 240px; }
 }

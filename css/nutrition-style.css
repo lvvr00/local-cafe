@@ -1,5 +1,5 @@
 .nutrition-page {
-    padding: 3rem 28rem;
+    padding: 3rem clamp(1rem, 8vw, 28rem); 
     color: #3e2b27;
     font-family: 'Outfit', sans-serif;
 }
@@ -30,7 +30,7 @@
     margin: 26px 0 12px;
     font-family: 'Outfit', serif;
     font-weight: 700;
-    font-size: 5rem;
+    font-size: clamp(2.6rem, 8vw, 5rem); 
     line-height: 1.1;
     color: #3e2b27;
 }
@@ -267,4 +267,10 @@
     .nutri-card-head { gap: 10px; padding-right: 12px; }
     .nutri-pics { width: 54px; height: 54px; }
     .nutri-card-body { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 700px) {
+    .nutri-card-head { margin: 5px 6px; }
+    .nutri-card-body { margin: 0 6px; padding: 16px 12px; }
+    .ingredients-info { margin: 8px 6px; }
 }
