@@ -38,7 +38,7 @@
 
 .order-banner-title {
   color: #FDF8F2;
-  font-size: clamp(2.4rem, 9vw, 8rem); /* CHANGED: was 8rem (the phone override targeted a class that isn't used) */
+  font-size: clamp(2.4rem, 9vw, 8rem);
   margin-bottom: 10px;
   text-align: center;
 }
