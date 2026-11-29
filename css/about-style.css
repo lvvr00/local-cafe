@@ -21,14 +21,14 @@
 }
 
 .menu-hero-subtitle {
-    padding: 50px;
-    max-width: 900px;
+    margin: 0 14rem;
+    padding: 35px;
 }
 
 .about-hero p {
     font-family: 'Lora', serif;
     font-size: 2rem;
-    text-align: justify;
+    text-align: center;
     color: rgb(240, 206, 185);
     margin-bottom: 50px;
     padding-bottom: 40px;
@@ -50,7 +50,7 @@
 .vibe {
     font-weight: 700;
     font-size: 2rem;
-    color: #b8844c;
+    color: #6d835f;
     text-transform: lowercase;
     letter-spacing: 2px;
     margin-bottom: 25px;
@@ -74,7 +74,7 @@
 
 
 .card:hover {
-    border-color: #b8844c;
+    border-color: #6d835f;
     box-shadow: 0 10px 22px rgba(54, 33, 24, 0.14);
 }
   
@@ -100,98 +100,103 @@
 .card p {
     font-size: 1rem;
     color: #5c493e;
-  }
+}
 
-  .value-list,
+.value-list,
 .space-info ul {
-  margin-left: 20px;
+    margin-left: 20px;
 }
 
 .value-list li,
 .space-info li {
-  margin-bottom: 10px;
+    margin-bottom: 10px;
 }
 
 .space-row {
-  display: flex;
-  gap: 30px;
-  align-items: center;
+    display: flex;
+    gap: 30px;
+    align-items: center;
 }
 
 .space-img {
-  width: 48%;
-  height: 360px;
-  object-fit: cover;
-  border-radius: 16px;
-  border: 3px solid #e6dacb;
-  filter: drop-shadow(0 6px 12px rgba(54, 33, 24, 0.15));
+    width: 48%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 3px solid #e6dacb;
+    filter: drop-shadow(0 6px 12px rgba(54, 33, 24, 0.15));
 }
 
 .space-img:hover {
-  filter: brightness(105%) drop-shadow(0 8px 16px rgba(54, 33, 24, 0.25));
+    filter: brightness(105%) drop-shadow(0 8px 16px rgba(54, 33, 24, 0.25));
 }
 
 .space-info {
-  flex: 1;
+    flex: 1;
 }
 
 .space-info p {
-  margin-bottom: 12px;
+    margin-bottom: 12px;
 }
 
 .space-info h3 {
-  color: #362118;
-  margin-top: 15px;
-  margin-bottom: 10px;
+    color: #362118;
+    margin-top: 15px;
+    margin-bottom: 10px;
 }
 
 .visit-box {
-  background-color: #ffffff;
-  border: 1px solid #ebe0d3;
-  border-radius: 20px;
-  padding: 35px;
-  box-shadow: 0 6px 16px rgba(54, 33, 24, 0.06);
+    background-color: #ffffff;
+    border: 1px solid #ebe0d3;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 6px 16px rgba(54, 33, 24, 0.06);
 }
 
 .visit-row {
-  display: flex;
-  gap: 30px;
-  align-items: center;
+    display: flex;
+    gap: 30px;
+    align-items: center;
 }
 
 .visit-info {
-  flex: 1;
+    flex: 1;
 }
 
 .visit-info p {
-  margin-bottom: 10px;
+    margin-bottom: 10px;
 }
 
 .visit-info a {
-  color: #b8844c;
-  font-weight: 600;
+    color: #6d835f;
+    font-weight: 600;
 }
 
 .visit-map {
-  flex: 1;
+    flex: 1;
 }
 
+
 .map-img {
-  width: 100%;
-  height: 260px;
-  object-fit: cover;
-  border-radius: 14px;
-  border: 2px solid #e6dacb;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 2px solid #e6dacb;
 }
 
 .map-img:hover {
-  filter: brightness(95%);
+    filter: brightness(95%);
 }
 
 .cta-row {
-  display: flex;
-  gap: 15px;
-  margin-top: 22px;
+    display: flex;
+    gap: 15px;
+    margin-top: 22px;
+}
+
+#get-direction-about-page {
+    color: #ffffff;
 }
 
 

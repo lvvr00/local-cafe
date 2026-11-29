@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Café</title>
+    <title>Angkor Café</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;0,900;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -17,18 +17,18 @@
         <div class="wrap header-inner">
           <a href="index.html" class="logo">
             <span class="logo-mark">
-                <img src="assets/cafe_logo.png" alt="CRAVE Logo">
+                <img src="assets/cafe-logo.jpg" alt="cafe logo">
             </span>
             <span class="logo-text">
-                <span class="logo-name">CRAVE</span>
-                <span class="logo-subtitle">Café &amp; Pastries</span>
+                <span class="logo-name">ANGKOR</span>
+                <span class="logo-subtitle">Coffee &amp; Pastries</span>
             </span>
           </a>
 
           <nav class="nav-desktop" aria-label="Primary">
               <a href="index.html">Home</a>
               <a href="about.html">Our Story</a>
-              <a href="menu.html" class="active">Menu</a>
+              <a href="menu.html">Menu</a>
               <a href="news.html">News &amp; Promos</a>
               <a href="contact.html">Visit Us</a>
           </nav>
@@ -43,7 +43,6 @@
     </header>
 
   <main class="order-main-wrapper">
-    <!-- Page Banner -->
     <section class="order-banner">
       <div class="wrap">
         <h1 class="order-banner-title">Order Ahead</h1>
@@ -51,25 +50,22 @@
       </div>
     </section>
 
-    <!-- Main Order Section -->
+    <!-- order section-->
     <section class="order-section">
       <div class="wrap">
-        <!-- Category Jump Tabs (same sections as menu.html) -->
+        <!-- categories tab -->
         <nav class="order-tabs">
           <ul class="order-tab-list">
-            <li><a href="#order-featured" class="order-tab-link semi-bold">Featured</a></li>
-            <li><a href="#order-coffee" class="order-tab-link semi-bold">Coffee</a></li>
-            <li><a href="#order-non-coffee" class="order-tab-link semi-bold">Non-coffee</a></li>
-            <li><a href="#order-pastries" class="order-tab-link semi-bold">Pastries</a></li>
-            <li><a href="#order-specials" class="order-tab-link semi-bold">Specials</a></li>
+            <li><a href="#order-featured" class="order-tab-link  ">Featured</a></li>
+            <li><a href="#order-coffee" class="order-tab-link  ">Coffee</a></li>
+            <li><a href="#order-non-coffee" class="order-tab-link  ">Non-coffee</a></li>
+            <li><a href="#order-pastries" class="order-tab-link  ">Pastries</a></li>
+            <li><a href="#order-specials" class="order-tab-link  ">Specials</a></li>
           </ul>
         </nav>
 
-        <!-- Semantic Order Form wrapping Menu Selections + Checkout Sidebar -->
         <form class="order-layout" action="#order-checkout" method="get">
-          <!-- Left Column: Item Selection (mirrors menu.html) -->
           <div class="order-menu-column">
-
             <div id="order-featured" class="order-group">
               <h2 class="order-group-title">Featured</h2>
 
@@ -83,7 +79,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-strawberry-matcha-latte" class="order-small-label semi-bold">Option</label>
+                        <label for="order-opt-strawberry-matcha-latte" class="order-small-label  ">Option</label>
                         <select id="order-opt-strawberry-matcha-latte" name="opt_strawberry_matcha_latte" class="order-select">
                           <option value="iced">Iced (Regular)</option>
                           <option value="large-iced">Large Iced (+$0.75)</option>
@@ -91,7 +87,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-strawberry-matcha-latte" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-strawberry-matcha-latte" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-strawberry-matcha-latte" name="qty_strawberry_matcha_latte" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -107,14 +103,14 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-almond-croissant" class="order-small-label semi-bold">Serving</label>
+                        <label for="order-opt-almond-croissant" class="order-small-label  ">Serving</label>
                         <select id="order-opt-almond-croissant" name="opt_almond_croissant" class="order-select">
                           <option value="warmed">Warmed Up</option>
                           <option value="regular">Room Temperature</option>
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-almond-croissant" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-almond-croissant" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-almond-croissant" name="qty_almond_croissant" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -130,14 +126,14 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-pancake-souffle" class="order-small-label semi-bold">Topping</label>
+                        <label for="order-opt-pancake-souffle" class="order-small-label  ">Topping</label>
                         <select id="order-opt-pancake-souffle" name="opt_pancake_souffle" class="order-select">
                           <option value="classic">Classic Maple &amp; Cream</option>
-                          <option value="berry">Extra Strawberry Compote (+$0.75)</option>
+                          <option value="berry">Extra Strawberry purée (+$0.75)</option>
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-pancake-souffle" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-pancake-souffle" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-pancake-souffle" name="qty_pancake_souffle" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -160,7 +156,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-americano" class="order-small-label semi-bold">Option</label>
+                        <label for="order-opt-americano" class="order-small-label  ">Option</label>
                         <select id="order-opt-americano" name="opt_americano" class="order-select">
                           <option value="hot">Hot (Regular)</option>
                           <option value="iced">Iced (Regular)</option>
@@ -168,7 +164,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-americano" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-americano" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-americano" name="qty_americano" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -184,7 +180,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-iced-latte" class="order-small-label semi-bold">Option</label>
+                        <label for="order-opt-iced-latte" class="order-small-label  ">Option</label>
                         <select id="order-opt-iced-latte" name="opt_iced_latte" class="order-select">
                           <option value="iced">Iced (Regular)</option>
                           <option value="large-iced">Large Iced (+$0.75)</option>
@@ -192,7 +188,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-iced-latte" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-iced-latte" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-iced-latte" name="qty_iced_latte" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -208,7 +204,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-cappuccino" class="order-small-label semi-bold">Option</label>
+                        <label for="order-opt-cappuccino" class="order-small-label  ">Option</label>
                         <select id="order-opt-cappuccino" name="opt_cappuccino" class="order-select">
                           <option value="hot">Hot (Regular)</option>
                           <option value="large-hot">Large Hot (+$0.75)</option>
@@ -216,7 +212,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-cappuccino" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-cappuccino" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-cappuccino" name="qty_cappuccino" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -232,14 +228,14 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-espresso" class="order-small-label semi-bold">Option</label>
+                        <label for="order-opt-espresso" class="order-small-label  ">Option</label>
                         <select id="order-opt-espresso" name="opt_espresso" class="order-select">
                           <option value="single">Single Shot (Regular)</option>
                           <option value="double">Double Shot (+$1.00)</option>
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-espresso" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-espresso" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-espresso" name="qty_espresso" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -255,7 +251,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-caramel-latte" class="order-small-label semi-bold">Option</label>
+                        <label for="order-opt-caramel-latte" class="order-small-label  ">Option</label>
                         <select id="order-opt-caramel-latte" name="opt_caramel_latte" class="order-select">
                           <option value="hot">Hot (Regular)</option>
                           <option value="iced">Iced (Regular)</option>
@@ -263,7 +259,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-caramel-latte" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-caramel-latte" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-caramel-latte" name="qty_caramel_latte" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -286,7 +282,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-matcha-latte" class="order-small-label semi-bold">Option</label>
+                        <label for="order-opt-matcha-latte" class="order-small-label  ">Option</label>
                         <select id="order-opt-matcha-latte" name="opt_matcha_latte" class="order-select">
                           <option value="iced">Iced (Regular)</option>
                           <option value="hot">Hot (Regular)</option>
@@ -294,7 +290,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-matcha-latte" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-matcha-latte" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-matcha-latte" name="qty_matcha_latte" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -310,7 +306,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-hot-chocolate" class="order-small-label semi-bold">Option</label>
+                        <label for="order-opt-hot-chocolate" class="order-small-label  ">Option</label>
                         <select id="order-opt-hot-chocolate" name="opt_hot_chocolate" class="order-select">
                           <option value="hot">Hot (Regular)</option>
                           <option value="large-hot">Large Hot (+$0.75)</option>
@@ -318,7 +314,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-hot-chocolate" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-hot-chocolate" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-hot-chocolate" name="qty_hot_chocolate" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -334,7 +330,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-spiced-chai-tea" class="order-small-label semi-bold">Option</label>
+                        <label for="order-opt-spiced-chai-tea" class="order-small-label  ">Option</label>
                         <select id="order-opt-spiced-chai-tea" name="opt_spiced_chai_tea" class="order-select">
                           <option value="hot">Hot (Regular)</option>
                           <option value="iced">Iced (Regular)</option>
@@ -342,7 +338,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-spiced-chai-tea" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-spiced-chai-tea" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-spiced-chai-tea" name="qty_spiced_chai_tea" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -358,7 +354,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-boba-milk-tea" class="order-small-label semi-bold">Option</label>
+                        <label for="order-opt-boba-milk-tea" class="order-small-label  ">Option</label>
                         <select id="order-opt-boba-milk-tea" name="opt_boba_milk_tea" class="order-select">
                           <option value="regular">Regular Boba</option>
                           <option value="less-sugar">Less Sugar</option>
@@ -366,7 +362,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-boba-milk-tea" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-boba-milk-tea" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-boba-milk-tea" name="qty_boba_milk_tea" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -382,7 +378,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-iced-lemon-tea" class="order-small-label semi-bold">Option</label>
+                        <label for="order-opt-iced-lemon-tea" class="order-small-label  ">Option</label>
                         <select id="order-opt-iced-lemon-tea" name="opt_iced_lemon_tea" class="order-select">
                           <option value="iced">Iced (Regular)</option>
                           <option value="large-iced">Large Iced (+$0.75)</option>
@@ -390,7 +386,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-iced-lemon-tea" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-iced-lemon-tea" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-iced-lemon-tea" name="qty_iced_lemon_tea" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -406,7 +402,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-hibiscus-iced-tea" class="order-small-label semi-bold">Option</label>
+                        <label for="order-opt-hibiscus-iced-tea" class="order-small-label  ">Option</label>
                         <select id="order-opt-hibiscus-iced-tea" name="opt_hibiscus_iced_tea" class="order-select">
                           <option value="iced">Iced (Regular)</option>
                           <option value="large-iced">Large Iced (+$0.75)</option>
@@ -414,7 +410,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-hibiscus-iced-tea" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-hibiscus-iced-tea" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-hibiscus-iced-tea" name="qty_hibiscus_iced_tea" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -437,14 +433,14 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-cinnamon-roll" class="order-small-label semi-bold">Serving</label>
+                        <label for="order-opt-cinnamon-roll" class="order-small-label  ">Serving</label>
                         <select id="order-opt-cinnamon-roll" name="opt_cinnamon_roll" class="order-select">
                           <option value="warmed">Warmed Up</option>
                           <option value="regular">Room Temperature</option>
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-cinnamon-roll" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-cinnamon-roll" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-cinnamon-roll" name="qty_cinnamon_roll" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -460,14 +456,14 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-french-croissant" class="order-small-label semi-bold">Serving</label>
+                        <label for="order-opt-french-croissant" class="order-small-label  ">Serving</label>
                         <select id="order-opt-french-croissant" name="opt_french_croissant" class="order-select">
                           <option value="warmed">Warmed Up</option>
                           <option value="regular">Room Temperature</option>
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-french-croissant" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-french-croissant" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-french-croissant" name="qty_french_croissant" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -483,14 +479,14 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-choco-chip-cookie" class="order-small-label semi-bold">Serving</label>
+                        <label for="order-opt-choco-chip-cookie" class="order-small-label  ">Serving</label>
                         <select id="order-opt-choco-chip-cookie" name="opt_choco_chip_cookie" class="order-select">
                           <option value="warmed">Warmed Up</option>
                           <option value="regular">Room Temperature</option>
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-choco-chip-cookie" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-choco-chip-cookie" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-choco-chip-cookie" name="qty_choco_chip_cookie" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -506,14 +502,14 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-chocolate-roll" class="order-small-label semi-bold">Serving</label>
+                        <label for="order-opt-chocolate-roll" class="order-small-label  ">Serving</label>
                         <select id="order-opt-chocolate-roll" name="opt_chocolate_roll" class="order-select">
                           <option value="warmed">Warmed Up</option>
                           <option value="regular">Room Temperature</option>
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-chocolate-roll" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-chocolate-roll" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-chocolate-roll" name="qty_chocolate_roll" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -529,7 +525,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-apple-pie" class="order-small-label semi-bold">Serving</label>
+                        <label for="order-opt-apple-pie" class="order-small-label  ">Serving</label>
                         <select id="order-opt-apple-pie" name="opt_apple_pie" class="order-select">
                           <option value="warmed">Warmed Up</option>
                           <option value="regular">Room Temperature</option>
@@ -537,7 +533,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-apple-pie" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-apple-pie" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-apple-pie" name="qty_apple_pie" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -553,14 +549,14 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-fruit-galette" class="order-small-label semi-bold">Serving</label>
+                        <label for="order-opt-fruit-galette" class="order-small-label  ">Serving</label>
                         <select id="order-opt-fruit-galette" name="opt_fruit_galette" class="order-select">
                           <option value="warmed">Warmed Up</option>
                           <option value="regular">Room Temperature</option>
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-fruit-galette" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-fruit-galette" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-fruit-galette" name="qty_fruit_galette" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -576,14 +572,14 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-honey-toast" class="order-small-label semi-bold">Topping</label>
+                        <label for="order-opt-honey-toast" class="order-small-label  ">Topping</label>
                         <select id="order-opt-honey-toast" name="opt_honey_toast" class="order-select">
                           <option value="classic">Classic Honey &amp; Cream</option>
                           <option value="ice-cream">Add Vanilla Ice Cream (+$1.00)</option>
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-honey-toast" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-honey-toast" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-honey-toast" name="qty_honey_toast" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -606,7 +602,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-peppermint-latte" class="order-small-label semi-bold">Option</label>
+                        <label for="order-opt-peppermint-latte" class="order-small-label  ">Option</label>
                         <select id="order-opt-peppermint-latte" name="opt_peppermint_latte" class="order-select">
                           <option value="hot">Hot (Regular)</option>
                           <option value="iced">Iced (Regular)</option>
@@ -614,7 +610,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-peppermint-latte" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-peppermint-latte" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-peppermint-latte" name="qty_peppermint_latte" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -630,14 +626,14 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-gingerbread-cookie" class="order-small-label semi-bold">Serving</label>
+                        <label for="order-opt-gingerbread-cookie" class="order-small-label  ">Serving</label>
                         <select id="order-opt-gingerbread-cookie" name="opt_gingerbread_cookie" class="order-select">
                           <option value="warmed">Warmed Up</option>
                           <option value="regular">Room Temperature</option>
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-gingerbread-cookie" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-gingerbread-cookie" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-gingerbread-cookie" name="qty_gingerbread_cookie" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -653,7 +649,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-chocolate" class="order-small-label semi-bold">Flavor</label>
+                        <label for="order-opt-chocolate" class="order-small-label  ">Flavor</label>
                         <select id="order-opt-chocolate" name="opt_chocolate" class="order-select">
                           <option value="dark">Dark Chocolate</option>
                           <option value="milk">Milk Chocolate</option>
@@ -661,7 +657,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-chocolate" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-chocolate" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-chocolate" name="qty_chocolate" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -677,14 +673,14 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-egg-tart" class="order-small-label semi-bold">Serving</label>
+                        <label for="order-opt-egg-tart" class="order-small-label  ">Serving</label>
                         <select id="order-opt-egg-tart" name="opt_egg_tart" class="order-select">
                           <option value="warmed">Warmed Up</option>
                           <option value="regular">Room Temperature</option>
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-egg-tart" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-egg-tart" class="order-small-label  ">Qty</label>
                         <input type="number" id="order-qty-egg-tart" name="qty_egg_tart" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -700,7 +696,7 @@
                     </div>
                     <div class="order-item-controls">
                       <div class="order-control-field">
-                        <label for="order-opt-chocolate-milkshake" class="order-small-label semi-bold">Option</label>
+                        <label for="order-opt-chocolate-milkshake" class="order-small-label">Option</label>
                         <select id="order-opt-chocolate-milkshake" name="opt_chocolate_milkshake" class="order-select">
                           <option value="regular">Regular</option>
                           <option value="large">Large (+$0.75)</option>
@@ -708,7 +704,7 @@
                         </select>
                       </div>
                       <div class="order-qty-field">
-                        <label for="order-qty-chocolate-milkshake" class="order-small-label semi-bold">Qty</label>
+                        <label for="order-qty-chocolate-milkshake" class="order-small-label">Qty</label>
                         <input type="number" id="order-qty-chocolate-milkshake" name="qty_chocolate_milkshake" class="order-qty-input" min="0" max="10" value="0">
                       </div>
                     </div>
@@ -720,30 +716,30 @@
 
           </div>
 
-          <!-- Right Column: Cart Summary & Checkout Form -->
-          <aside id="order-checkout" class="order-cart-box">
+          <!-- checkout section -->
+          <aside class="order-cart-box">
             <div class="order-cart-header">
-              <h2 class="order-cart-title">Your Order Details</h2>
-              <p class="order-cart-sub">Ready in ~15 mins for counter pickup</p>
+              <h2 class="order-cart-title">Your Order</h2>
+              <p class="order-cart-sub">Ready in 10 ~ 15min</p>
             </div>
 
             <ul class="order-summary-list">
               <li class="order-summary-row">
                 <span>Counter Pickup</span>
-                <span class="semi-bold">Free</span>
+                <span class=" ">Free</span>
               </li>
               <li class="order-summary-row">
                 <span>Local Delivery</span>
-                <span class="semi-bold">$1.50</span>
+                <span class=" ">$1.50</span>
               </li>
               <li class="order-summary-row order-summary-promo">
-                <span>Student Promo Code</span>
-                <span class="bold">CRAVE10 (10% Off)</span>
+                <span>Promo Codes</span>
+                <span class="bold">up to 20% off!</span>
               </li>
             </ul>
 
             <div class="order-form-group">
-              <label for="order-type" class="order-label semi-bold">Order Type</label>
+              <label for="order-type" class="order-label  ">Order Type</label>
               <select id="order-type" name="order_type" class="order-input">
                 <option value="pickup">Counter Pickup (Ready ~15 mins)</option>
                 <option value="delivery">Local Delivery (+$1.50)</option>
@@ -751,7 +747,7 @@
             </div>
 
             <div class="order-form-group">
-              <label for="order-time" class="order-label semi-bold">Pickup / Delivery Time</label>
+              <label for="order-time" class="order-label  ">Pickup / Delivery Time</label>
               <select id="order-time" name="order_time" class="order-input">
                 <option value="asap">ASAP (~15 mins)</option>
                 <option value="30min">In 30 mins</option>
@@ -760,27 +756,27 @@
             </div>
 
             <div class="order-form-group">
-              <label for="order-name" class="order-label semi-bold">Your Name</label>
-              <input type="text" id="order-name" name="customer_name" class="order-input" placeholder="Enter your full name" required>
+              <label for="order-name" class="order-label  ">Your Name</label>
+              <input type="text" id="order-name" name="customer_name" class="order-input" placeholder="(e.g. John Doe)" required>
             </div>
 
             <div class="order-form-group">
-              <label for="order-phone" class="order-label semi-bold">Phone Number</label>
-              <input type="tel" id="order-phone" name="customer_phone" class="order-input" placeholder="012 345 678" required>
+              <label for="order-phone" class="order-label  ">Phone Number</label>
+              <input type="tel" id="order-phone" name="customer_phone" class="order-input" placeholder="(e.g. 012 345 678)" required>
             </div>
 
             <div class="order-form-group">
-              <label for="order-address" class="order-label semi-bold">Delivery Address (if delivery)</label>
-              <input type="text" id="order-address" name="delivery_address" class="order-input" placeholder="Street or landmark in Phnom Penh">
+              <label for="order-address" class="order-label  ">Delivery Address (if delivery)</label>
+              <input type="text" id="order-address" name="delivery_address" class="order-input" placeholder="(e.g. 123District Phnom Penh)">
             </div>
 
             <div class="order-form-group">
-              <label for="order-promo" class="order-label semi-bold">Promo Code</label>
-              <input type="text" id="order-promo" name="promo_code" class="order-input" placeholder="Enter CRAVE10">
+              <label for="order-promo" class="order-label  ">Promo Code</label>
+              <input type="text" id="order-promo" name="promo_code" class="order-input" placeholder="(e.g. coffee123)">
             </div>
 
             <div class="order-form-group">
-              <label for="order-payment" class="order-label semi-bold">Payment Method</label>
+              <label for="order-payment" class="order-label  ">Payment Method</label>
               <select id="order-payment" name="payment_method" class="order-input">
                 <option value="counter">Pay at Counter</option>
                 <option value="khqr">KHQR / ABA</option>
@@ -789,13 +785,13 @@
             </div>
 
             <div class="order-form-group">
-              <label for="order-notes" class="order-label semi-bold">Special Notes (optional)</label>
-              <textarea id="order-notes" name="order_notes" class="order-input order-textarea" rows="3" placeholder="Less ice, 50% sugar, extra napkins..."></textarea>
+              <label for="order-notes" class="order-label  ">Special Notes (optional)</label>
+              <textarea id="order-notes" name="order_notes" class="order-input order-textarea" rows="3" placeholder="less ice, 50% sugar..."></textarea>
             </div>
 
             <div class="order-form-actions">
-              <button type="submit" class="order-btn-submit semi-bold">Place Order</button>
-              <button type="reset" class="order-btn-reset semi-bold">Clear Form</button>
+              <button type="submit" class="order-btn-submit  ">Place Order</button>
+              <button type="reset" class="order-btn-reset  ">Clear Form</button>
             </div>
           </aside>
 
@@ -811,10 +807,10 @@
           <div class="logo">
               <a href="index.html" class="logo">
                   <span class="logo-mark">
-                      <img src="assets/cafe_logo.png" alt="CRAVE Logo">
+                      <img src="assets/cafe-logo.jpg" alt=" ANGKOR Logo">
                   </span>
                   <span class="logo-text-footer">
-                      <span class="logo-name-footer">CRAVE</span>
+                      <span class="logo-name-footer"> ANGKOR</span>
                   </span>
               </a>
           </div>
@@ -846,7 +842,7 @@
         </div>
       </div>
       <div class="wrap footer-bottom">
-        <p>© 2026 CRAVE Café. Crafted with warm espresso &amp; care.</p>
+        <p>© 2026  ANGKOR Café. Crafted with warm espresso &amp; care.</p>
         <div class="social-media">
           <a href="">Instagram</a>
           <a href="">Facebook</a>

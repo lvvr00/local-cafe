@@ -1,84 +1,65 @@
-body.order-page {
-    font-family: 'Outfit', sans-serif;
-    color: #3B2319;
-    background-color: #FDF8F2;
-    line-height: 1.6;
-  }
-  
-  .order-page h1,
-  .order-page h2,
-  .order-page h3,
-  .order-page h4,
-  .order-page h5,
-  .order-page h6 {
-    font-family: 'Fraunces', serif;
-    color: #3B2319;
-  }
-  
-  .order-page main {
+
+.order-page main {
     max-width: none;
     margin: 0;
     padding: 0;
-  }
-  
-  .order-page .site-footer {
+}
+
+.order-page .site-footer {
     text-align: left;
-  }
+}
   
-  .order-page .btn.btn-filled {
+.order-page .btn.btn-filled {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background-color: #C86D51;
+    background-color: #5D6A50;
     color: #FDF8F2;
     border: 1px solid transparent;
     padding: 0.85rem 1.5rem;
     border-radius: 1rem;
     font-family: 'Outfit', sans-serif;
     font-weight: 500;
-  }
+}
   
-  .order-page .btn.btn-filled:hover {
-    background-color: #A85238;
-    color: #FDF8F2;
-  }
-  
-  .order-banner {
-    background: linear-gradient(rgba(59, 35, 25, 0.82), rgba(59, 35, 25, 0.88)),
-                url('assets/cafe-counter.jpg') center/cover no-repeat;
-    color: #FDF8F2;
+.order-banner {
+    width: 100%;
+    min-height: 60vh;
+    background-image: linear-gradient(rgba(59, 35, 25, 0.55), rgba(59, 35, 25, 0.72)), url('/assets/cafe-counter.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
     padding: 56px 0;
-  }
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
   
-  .order-eyebrow {
-    color: #E6A15C;
-    font-size: 0.85rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    margin-bottom: 10px;
-  }
   
-  .order-page .order-banner-title {
+.order-banner-title {
     color: #FDF8F2;
-    font-size: 2.6rem;
+    font-size: 8rem;
     margin-bottom: 10px;
+    text-align: center;
   }
   
-  .order-banner-desc {
-    max-width: 540px;
+.order-banner-desc {
+  font-family: 'Lora', serif;
     color: #F4ECE1;
-    font-size: 0.98rem;
+    font-size: 1.15rem;
+    text-align: center;
+    max-width: 800px;
   }
   
-  .order-section {
+.order-section {
     padding: 36px 0 56px;
   }
   
-  .order-tabs {
+.order-tabs {
     margin-bottom: 28px;
   }
   
-  .order-tab-list {
+.order-tab-list {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
@@ -87,52 +68,49 @@ body.order-page {
     margin: 0;
   }
   
-  .order-tab-link {
+.order-tab-link {
     display: inline-block;
     padding: 8px 18px;
     border-radius: 999px;
-    border: 1px solid #E2D5C3;
+    border: 1px solid #6B5048;
     background-color: #FFFFFF;
     color: #3B2319;
     font-size: 0.9rem;
     text-decoration: none;
     transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-  }
+}
   
-  .order-tab-link:hover,
-  .order-tab-link:focus {
+.order-tab-link:hover,
+.order-tab-link:focus {
     background-color: #3B2319;
     color: #FDF8F2;
     border-color: #3B2319;
-  }
+}
   
-  .order-tab-link:active {
-    background-color: #C86D51;
-    border-color: #C86D51;
-  }
+.order-tab-link:active {
+    background-color: #5D6A50;
+    border-color: #5D6A50;
+}
   
-  .order-layout {
+.order-layout {
     display: flex;
     flex-wrap: wrap;
     gap: 30px;
     align-items: flex-start;
-  }
+}
   
-  .order-menu-column {
+.order-menu-column {
     flex: 2 1 560px;
-  }
+}
 
-  /* =====================================================================
-     FOOD SECTION  (styled to match the cards on the menu page)
-     ===================================================================== */
+  /* food section */
 
-  .order-group {
+.order-group {
     margin-bottom: 48px;
     scroll-margin-top: 20px;
-  }
+}
 
-  /* section heading with a dashed rule trailing off to the right */
-  .order-menu-column .order-group-title {
+.order-menu-column .order-group-title {
     display: flex;
     align-items: center;
     gap: 18px;
@@ -141,25 +119,18 @@ body.order-page {
     font-style: italic;
     font-weight: 700;
     text-transform: lowercase;
+    letter-spacing: 0.5rem;
     color: #3e2b27;
     margin: 0 0 24px;
   }
 
-  .order-group-title::after {
-    content: "";
-    flex: 1;
-    border-top: 2px dashed rgba(99, 56, 56, 0.25);
-  }
-
-  /* equal-height card grid */
-  .order-items-grid {
+.order-items-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
     gap: 28px;
   }
 
-  /* ---------- card ---------- */
-  .order-item-card {
+.order-item-card {
     display: flex;
     flex-direction: column;
     box-sizing: border-box;
@@ -176,13 +147,10 @@ body.order-page {
     box-shadow: 0 18px 30px -14px rgba(62, 43, 39, 0.4);
   }
 
-  /* highlights the card you are currently editing */
   .order-item-card:focus-within {
-    border-color: #C86D51;
+    border-color: #5D6A50;
   }
 
-  /* warm tile behind the picture (works for transparent PNGs; for
-     regular photos change object-fit to "cover" and remove the padding) */
   .order-item-img {
     display: block;
     width: 100%;
@@ -191,7 +159,6 @@ body.order-page {
     object-fit: cover;
     box-sizing: border-box;
     border-radius: 16px;
-    background: radial-gradient(circle at 50% 62%, #F8EBDA 0%, #F1DCC2 75%);
   }
 
   .order-item-body {
@@ -205,49 +172,45 @@ body.order-page {
   .order-item-top {
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
+    align-items: center;
     gap: 10px;
     margin-bottom: 6px;
   }
 
   .order-menu-column .order-item-name {
-    font-family: 'Lora', serif;
-    font-size: 1.15rem;
-    font-weight: 700;
+    font-family: 'Outfit', sans-serif;
+    text-transform: lowercase;
+    font-size: 1.2rem;
+    font-weight: 600;
     line-height: 1.3;
     color: #3e2b27;
     margin: 0;
   }
 
-  /* price pill, same as the menu (sage for baked goods) */
-  .order-item-price {
+.order-item-price {
     flex: none;
     padding: 3px 12px;
     border-radius: 999px;
-    background-color: #B5533C;
-    color: #fff;
-    font-family: 'Lora', serif;
+    background-color: #5D6A50;
+    color: #FFFFFF;
+    font-family: 'Outfit', sans-serif;
     font-size: 0.9rem;
     font-weight: 700;
     white-space: nowrap;
   }
 
-  #order-pastries .order-item-price {
-    background-color: #5F6F52;
-  }
-
-  .order-item-controls {
+.order-item-controls {
     display: flex;
     gap: 10px;
     align-items: flex-end;
   }
 
-  .order-control-field {
+.order-control-field {
     flex: 1;
     min-width: 0;
   }
 
-  .order-qty-field {
+.order-qty-field {
     width: 68px;
   }
 
@@ -258,15 +221,15 @@ body.order-page {
     margin-bottom: 4px;
   }
 
-  .order-select,
-  .order-qty-input {
+.order-select,
+.order-qty-input {
     width: 100%;
-    font-family: 'Outfit', sans-serif;
-    font-size: 0.84rem;
+    font-family: 'Lora', serif;
+    font-size: 0.85rem;
     padding: 8px 10px;
-    border: 1px solid #EADCCB;
+    border: 1px solid #a1b58e;
     border-radius: 12px;
-    background-color: #FDF8F2;
+    background-color: #f6ffee;
     color: #3B2319;
     box-sizing: border-box;
   }
@@ -274,8 +237,8 @@ body.order-page {
   .order-select:focus,
   .order-qty-input:focus {
     outline: none;
-    border-color: #C86D51;
-    background-color: #FFFFFF;
+    border-color: #5D6A50;
+    background-color: #dbe3d4;
   }
 
   @media (max-width: 640px) {
@@ -295,19 +258,22 @@ body.order-page {
     }
   }
 
-  /* ===================== end of food section ===================== */
+  /* cart */
   
-  .order-cart-box {
+.order-cart-box {
+    position: sticky;
+    z-index: 10;
     flex: 1 1 320px;
-    background-color: #FFFFFF;
-    border: 1px solid #EAE0D2;
-    border-radius: 16px;
+    background-color: #fffcf7;
+    border: 1px solid #dbe3d4;
+    border-radius: 20px;
     padding: 22px;
     box-sizing: border-box;
-  }
+    box-shadow: 0 10px 24px -14px rgba(62, 43, 39, 0.35);
+}
   
   .order-cart-header {
-    border-bottom: 1px solid #F4ECE1;
+    border-bottom: 1px solid #dbe3d4;
     padding-bottom: 12px;
     margin-bottom: 16px;
   }
@@ -315,21 +281,26 @@ body.order-page {
   .order-cart-title {
     font-size: 1.35rem;
     margin-bottom: 2px;
+    text-align: center;
   }
   
   .order-cart-sub {
-    font-size: 0.84rem;
+    font-family: 'Lora', serif;
+    font-size: 0.85rem;
     color: #7D675B;
+    text-align: center;
   }
   
   .order-summary-list {
     list-style: none;
     padding: 12px;
     margin: 0 0 18px 0;
-    background-color: #FDF8F2;
-    border: 1px solid #EAE0D2;
+    background-color: #dbe3d4;
+    border: 1px solid #5D6A50;
     border-radius: 10px;
+    font-family: 'Lora', serif;
   }
+
   
   .order-summary-row {
     display: flex;
@@ -340,7 +311,7 @@ body.order-page {
   
   .order-summary-promo {
     color: #5D6A50;
-    border-top: 1px dashed #E2D5C3;
+    border-top: 1px dashed #4c5642;
     margin-top: 6px;
     padding-top: 8px;
   }
@@ -351,27 +322,27 @@ body.order-page {
   
   .order-label {
     display: block;
-    font-size: 0.84rem;
+    font-size: 0.9rem;
     margin-bottom: 4px;
     color: #3B2319;
   }
   
   .order-input {
     width: 100%;
-    font-family: 'Outfit', sans-serif;
+    font-family: 'Lora', serif;
     font-size: 0.88rem;
     padding: 10px;
-    border: 1px solid #E2D5C3;
+    border: 1px solid #a1b58e;
     border-radius: 8px;
-    background-color: #FDF8F2;
+    background-color: #dbe3d4;
     color: #3B2319;
     box-sizing: border-box;
   }
   
   .order-input:focus {
     outline: none;
-    border-color: #C86D51;
-    background-color: #FFFFFF;
+    border-color: #5D6A50;
+    background-color: #f3f9ee;
   }
   
   .order-textarea {
@@ -390,7 +361,7 @@ body.order-page {
     padding: 12px 18px;
     border: none;
     border-radius: 12px;
-    background-color: #C86D51;
+    background-color: #5D6A50;
     color: #FDF8F2;
     font-family: 'Outfit', sans-serif;
     font-size: 0.96rem;
@@ -399,7 +370,7 @@ body.order-page {
   }
   
   .order-btn-submit:hover {
-    background-color: #A85238;
+    background-color: #4c5642;
   }
   
   .order-btn-submit:active {
@@ -409,7 +380,7 @@ body.order-page {
   .order-btn-reset {
     width: 100%;
     padding: 10px 18px;
-    border: 1px solid #E2D5C3;
+    border: 1px solid #dbe3d4;
     border-radius: 12px;
     background-color: #FFFFFF;
     color: #3B2319;
@@ -420,8 +391,8 @@ body.order-page {
   }
   
   .order-btn-reset:hover {
-    border-color: #C86D51;
-    background-color: #FDF8F2;
+    border-color: #5D6A50;
+    background-color: #f3f9ee;
   }
   
   @media (max-width: 960px) {

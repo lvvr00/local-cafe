@@ -10,7 +10,7 @@ a {
     color: #FDF8F2;
 }
 
-h1,h2,h3,h4 {
+h1, h2, h3, h4 {
     font-family: 'Outfit', serif;
     font-weight: 600;
     color: #3B2319;
@@ -29,12 +29,12 @@ h1,h2,h3,h4 {
 .logo-name {
     font-family: 'Fraunces', serif;
     font-weight: 700;
-    font-size: 1.6rem;
+    font-size: 1.4rem;
     color: #3B2319;
 }
   
 .logo-subtitle {
-    font-size: .65rem;
+    font-size: 0.65rem;
     letter-spacing: .12em;
     text-transform: lowercase;
     color: #C86D51;
@@ -44,9 +44,9 @@ h1,h2,h3,h4 {
 /*navigations*/
 
 .nav-desktop a {
-    font-size: .9rem;
+    font-size: 0.9rem;
     font-weight: 500;
-    color: rgba(59,35,25,.8);
+    color: rgba(59, 35, 25, 0.8);
     text-decoration: none;
 }
   
@@ -81,13 +81,13 @@ h1,h2,h3,h4 {
     font-weight: 700;
     font-size: 5rem;
     line-height: 1.05;
-    letter-spacing: -.01em;
+    letter-spacing: -0.01em;
     color: #FDF8F2;
-    text-shadow: 0 4px 24px rgba(0,0,0,.4);
+    text-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
 }
 
 .hero-subtitle {
-    color: rgba(253,248,242,.92);
+    color: rgba(253, 248, 242, 0.92);
     font-size: 1.2rem;
 }
 
@@ -129,63 +129,36 @@ h1,h2,h3,h4 {
     color: #FDF8F2;
   }
 
-  .polaroid figcaption {
-    font-family: 'Fraunces', serif;
-    font-weight: 600;
-    font-style: italic;
-    text-align: center;
-    font-size: 1.1rem;
-  }
-
-  .wall-title {
-    font-family: 'Fraunces', serif;
-    font-style: italic;
-    font-weight: 700;
-    font-size: 2.6rem;
-    line-height: 1.05;
-    text-align: center;
-    color: #3B2319;
-  }
-  
-.wall-tape {
-    font-size: .8rem;
-    font-weight: 700;
-    text-align: center;
-    color: #FFFFFF;
-  }
-  
-.menu-tiles-name {
-    font-size: 1.05rem;
-    font-weight: 600;
-    line-height: 1.2;
-    text-align: center;
-    color: #3B2319;
-  }
-  
-.menu-tiles-price {
-    font-family: 'Fraunces', serif;
-    font-weight: 700;
-    font-size: 1.25rem;
-    color: #A85238;
-}
-  
-@media (min-width:1000px) {
-    .wall-title {
-      font-size: 3.4rem;
-    }}
-  
 /* events */
+
+.events-header h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 5rem;
+    color: #FDF8F2;
+}
+
+.events-header p {
+    font-family: 'Lora', serif;
+    font-size: 1.5rem;
+    color: #FDF8F2;
+}
+
 .event-text h2 {
     font-family: 'Outfit', sans-serif;
     font-size: 1.9rem;
     color: #FDF8F2;
 }
+
+.events-header p {
+    font-family: 'Lora', serif;
+    color: #FDF8F2;
+}
   
 .event-text p {
-    color: rgba(253,248,242,.8);
+    color: rgba(253, 248, 242, 0.8);
 }
 
-.highlights {
+.events-topper {
     color: #FDF8F2;
 }
 
@@ -203,7 +176,7 @@ h1,h2,h3,h4 {
 }
 
 .intro-to-nooks h1 em {
-    color: #A85238;
+    color: #46533a;
     text-transform: uppercase;
 }
 
@@ -218,12 +191,12 @@ h1,h2,h3,h4 {
     font-size: 8rem;
     font-style: italic;
     font-weight: 700;
-    color: #f4c9b7;
+    color: #eafcd8;
 }
 
 .interior-text p {
     font-size: 2rem;
-    color: #FDF8F2;
+    color: #f5ffec;
 }
 
 .right-side {
@@ -250,35 +223,35 @@ h1,h2,h3,h4 {
 }
 
 .footer-grid h4 {
-    font-size: .72rem;
+    font-size: 0.75rem;
     text-transform: uppercase;
-    letter-spacing: .08em;
-    color: #E6A15C;
+    letter-spacing: 0.08em;
+    color: #46533a;
 }
   
 .footer-link-accent {
-    color: #E6A15C;
+    color: #82986d;
     font-weight: 600;
 }
   
-.footer-grid ul i {
-    font-size: .85rem;
-    color: rgba(253,248,242,.8);
+.footer-grid ul li {
+    font-size: 0.85rem;
+    color: rgba(253, 248, 242, 0.8);
 }
   
   .footer-grid a:hover {
-    color: #E6A15C;
+    color: #46533a;
 }
   
 .footer-brand p {
-    font-size: .8rem;
+    font-size: 0.85rem;
     color: rgba(253,248,242,.7);
 }
   
 .footer-bottom {
     text-align: center;
-    font-size: .75rem;
-    color: rgba(253,248,242,.5);
+    font-size: 0.75rem;
+    color: rgba(253,248,242, 0.5);
 }
 
 /*menu page*/
